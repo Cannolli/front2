@@ -1,0 +1,75 @@
+body.forest {
+    background: #001500;
+    color: #d4ffd4;
+}
+
+body.dark {
+    background: #111;
+    color: #eee;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #0b3d0b;
+    color: #c2ffc2;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: #b4ffb4;
+    text-decoration: none;
+}
+
+.banner-home {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* PROJETOS */
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #002000;
+    padding: 15px;
+    width: 320px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card .detalhes {
+    display: none;
+    margin-top: 10px;
+}
+
+.card.expand .detalhes {
+    display: block;
+    background: #003000;
+    padding: 10px;
+    border-radius: 8px;
+}
+canvas {
+    max-width: 1000px;
+    max-height: 550px;
+    margin: 50px auto;
+    display: block;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="forest">
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Inclusão Digital</div>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="dados.html">Dados</a></li>
+        </ul>
+        <button id="toggleTheme">Mudar Tema</button>
+    </nav>
+</header>
+
+<section class="dados">
+    <h2>Acesso à Tecnologia no Brasil</h2>
+
+    <h3>Acesso por Região</h3>
+    <canvas id="graficoAcesso"></canvas>
+
+    <h3>Evolução Histórica</h3>
+    <canvas id="graficoLinha"></canvas>
+
+    <h3>Dispositivos Mais Utilizados</h3>
+    <canvas id="graficoPizza"></canvas>
+</section>
+
+<script src="graficos.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>
